@@ -1,0 +1,2 @@
+import React from "react";
+export default function FormCard({title,subtitle,children}){return <section className="container" style={{paddingTop:40,paddingBottom:40}}><div className="card" style={{padding:24}}><p className="kicker">Formulaire</p><h1 className="title">{title}</h1>{subtitle&&<p className="muted">{subtitle}</p>}<div style={{marginTop:24,display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:16}}>{children}</div></div></section>}
